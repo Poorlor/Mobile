@@ -9,14 +9,14 @@ import androidx.compose.ui.text.style.TextGeometricTransform
 import androidx.compose.ui.unit.sp
 import com.example.lab7.R
 
-val DashboardFont = FontFamily(
+val ShopFont = FontFamily(
     Font(R.font.unbounded_semibold, FontWeight.SemiBold),
     Font(R.font.unbounded_bold, FontWeight.Bold)
 )
 
 val Typography = Typography(
     bodyLarge = TextStyle(
-        fontFamily = DashboardFont,
+        fontFamily = ShopFont,
         fontWeight = FontWeight.SemiBold,
         fontSize = 14.sp,
         lineHeight = 18.sp,
